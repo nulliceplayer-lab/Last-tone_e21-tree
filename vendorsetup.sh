@@ -1,10 +1,3 @@
-#
-# Copyright (C) 2026 The Android Open Source Project
-# Copyright (C) 2026 SebaUbuntu's TWRP device tree generator
-#
-# SPDX-License-Identifier: Apache-2.0
-#
-
-add_lunch_combo omni_TONE_e21-user
-add_lunch_combo omni_TONE_e21-userdebug
-add_lunch_combo omni_TONE_e21-eng
+add_lunch_combo twrp_TONE_e21-user
+add_lunch_combo twrp_TONE_e21-userdebug
+add_lunch_combo twrp_TONE_e21-eng
